@@ -1,0 +1,28 @@
+:root{color-scheme:light dark;--bg:light-dark(#fff,#0b1220);--ink:light-dark(#101828,#eef1f8);--soft:light-dark(#475467,#b3bdd1);--line:light-dark(#dfe3ec,#26324d);--panel:light-dark(#f0efff,#161f3a);--accent:light-dark(#4a3ce0,#a9a2ff)}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 "Segoe UI",system-ui,-apple-system,Roboto,sans-serif}
+a{color:var(--accent)}
+header,main,footer{max-width:1040px;margin:0 auto;padding:0 24px}
+header{display:flex;flex-wrap:wrap;gap:8px 24px;align-items:center;justify-content:space-between;padding-top:20px;padding-bottom:20px}
+header b{font-size:18px}
+nav{display:flex;gap:20px}
+nav a{padding:8px 0}
+h1{font-size:clamp(32px,5vw,50px);line-height:1.1;margin:0 0 18px;letter-spacing:-.02em;text-wrap:balance}
+h2{font-size:24px;line-height:1.25;margin:44px 0 10px}
+p,ul,ol{margin:0 0 14px;max-width:68ch}
+li{margin-bottom:7px}
+.hero{background:#0b1220;color:#eef1f8}
+.hero>div{max-width:1040px;margin:0 auto;padding:clamp(40px,7vw,84px) 24px;display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:clamp(28px,5vw,64px);align-items:center}
+.hero p{color:#c3cbdd;font-size:19px}
+.hero svg{width:100%;height:auto;display:block}
+.cols{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:32px}
+.cols h3{margin:0 0 6px;font-size:18px}
+.cols p{color:var(--soft)}
+.note{background:var(--panel);border-radius:14px;padding:20px 24px;margin:28px 0}
+.note p:last-child{margin:0}
+table{width:100%;border-collapse:collapse;margin:0 0 14px}
+th,td{text-align:left;vertical-align:top;padding:11px 14px 11px 0;border-bottom:1px solid var(--line)}
+footer{margin-top:64px;padding-top:24px;padding-bottom:40px;border-top:1px solid var(--line);color:var(--soft);font-size:15px}
+.doc{padding-top:32px}
+@media(max-width:760px){.hero>div,.cols{grid-template-columns:minmax(0,1fr)}.cols{gap:18px}}
+@media(max-width:520px){tr{display:block;border-bottom:1px solid var(--line);padding:10px 0}th,td{display:block;border:0;padding:2px 0}thead{display:none}}
